@@ -1,0 +1,52 @@
+[
+    {
+        "question": "How many units of Deep Groove Ball Bearing 6205 are in stock?",
+        "expected_answer": "480",
+        "notes": "inventory.quantity_available for product_id=1"
+    },
+    {
+        "question": "Which products are below their reorder level?",
+        "expected_answer": "Taper Roller Bearing 30205",
+        "notes": "only product_id=4 has quantity_available (30) < reorder_level (50)"
+    },
+    {
+        "question": "What is the status of order number 3?",
+        "expected_answer": "Pending",
+        "notes": "sales_orders.status for order_id=3"
+    },
+    {
+        "question": "Which customer has the most orders?",
+        "expected_answer": "Rohan Mehta",
+        "notes": "customer_id=1 appears in 2 orders (order_id 1 and 6), tied with customer_id=2 (order_id 2 and 7) - check both are acceptable"
+    },
+    {
+        "question": "What is the total unpaid invoice amount?",
+        "expected_answer": "28700",
+        "notes": "sum of invoices where paid=0: 17800 + 6100 + 4800 = 28700"
+    },
+    {
+        "question": "Who is the supplier for the Mechanical Face Seal MS-12, and what's their reliability score?",
+        "expected_answer": "EliteSeal Rubber Co, 8.9",
+        "notes": "product_id=2 -> supplier_id=4"
+    },
+    {
+        "question": "What is the unit price of the Brass Gate Valve 2 inch?",
+        "expected_answer": "890",
+        "notes": "products.unit_price for product_id=3"
+    },
+    {
+        "question": "Which warehouse stores the O-Ring Kit NBR 50pc?",
+        "expected_answer": "Warehouse B - Chennai",
+        "notes": "inventory.warehouse for product_id=5"
+    },
+    {
+        "question": "How many purchase orders are still in transit?",
+        "expected_answer": "1",
+        "notes": "purchase_orders where status='In Transit' - only po_id=2"
+    },
+    {
+        "question": "What is the reliability score of Precision Alloys Ltd?",
+        "expected_answer": "9.1",
+        "notes": "suppliers.reliability_score for supplier_id=2"
+    }
+]

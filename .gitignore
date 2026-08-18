@@ -1,0 +1,26 @@
+# Environment / secrets
+.env
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Database (generated, don't commit)
+data/erp.db
+data/query_history.jsonl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
